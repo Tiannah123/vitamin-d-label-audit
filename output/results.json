@@ -1,0 +1,35 @@
+{
+  "labels_fetched": 780,
+  "products": 604,
+  "excluded": 8,
+  "adult_products": 586,
+  "child_products": 18,
+  "pct_d3": 98.5,
+  "pct_mcg_listed": 86.4,
+  "iu_only": 82,
+  "both_units": 0,
+  "units_disagree": 0,
+  "dv_listed": 601,
+  "dv_mismatch": 107,
+  "dv_mismatch_old_basis": 82,
+  "adult_with_daily": 559,
+  "adult_above_ul": 257,
+  "no_daily_servings": 27,
+  "weekly_products": 16,
+  "conflicting_directions": 3,
+  "adult_5000iu": 206,
+  "third_party": 39,
+  "dose_bands": {
+    "<=25 mcg": 150,
+    "25-50": 116,
+    "50-100": 36,
+    "100-250": 256,
+    ">250": 1
+  },
+  "score_median": 48.0,
+  "score_bands": {
+    "<50": 316,
+    "50-69": 40,
+    "70+": 248
+  }
+}
